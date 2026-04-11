@@ -1,6 +1,6 @@
 # Finance Dashboard UI
 
-Finance Dashboard UI for the Frontend Developer Intern assignment at Zorvyn.
+Finance Dashboard.
 
 ## Documentation
 
